@@ -389,7 +389,9 @@ section { padding: 100px 0; }
   padding: 28px;
   box-shadow: var(--shadow-l);
 }
-.review-stars { color: #f5a623; letter-spacing: 2px; font-size: 16px; margin-bottom: 14px; }
+.review-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+.review-stars { color: #f5a623; letter-spacing: 2px; font-size: 16px; }
+.google-g { flex-shrink: 0; }
 .review-card p { color: var(--text-l); font-size: 15px; line-height: 1.55; margin-bottom: 22px; }
 .review-author { display: flex; align-items: center; gap: 12px; }
 .review-avatar {
