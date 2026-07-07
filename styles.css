@@ -364,6 +364,46 @@ section { padding: 100px 0; }
 .trust-item a { color: var(--red); font-weight: 600; }
 .trust-item a:hover { text-decoration: underline; }
 
+/* Avis clients */
+.reviews { background: var(--bg-l-alt); }
+.reviews-disclaimer {
+  margin-top: 10px;
+  font-size: 13px;
+  font-style: italic;
+  color: #b3803f;
+  background: rgba(227,157,27,0.12);
+  border: 1px solid rgba(227,157,27,0.3);
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.review-card {
+  background: var(--card-l);
+  border: 1px solid var(--border-l);
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: var(--shadow-l);
+}
+.review-stars { color: #f5a623; letter-spacing: 2px; font-size: 16px; margin-bottom: 14px; }
+.review-card p { color: var(--text-l); font-size: 15px; line-height: 1.55; margin-bottom: 22px; }
+.review-author { display: flex; align-items: center; gap: 12px; }
+.review-avatar {
+  width: 38px; height: 38px;
+  border-radius: 50%;
+  background: rgba(227,27,35,0.12);
+  color: var(--red);
+  font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display);
+}
+.review-author strong { display: block; font-size: 14px; color: var(--text-l); }
+.review-author span { font-size: 12px; color: var(--text-l-muted); }
+
 /* FAQ */
 .faq { background: var(--bg-l); }
 .faq-list { display: flex; flex-direction: column; gap: 14px; }
@@ -525,6 +565,7 @@ section { padding: 100px 0; }
   .main-nav a:last-child { border-bottom: none; }
   .services-grid { grid-template-columns: repeat(2, 1fr); }
   .values-grid { grid-template-columns: repeat(2, 1fr); }
+  .reviews-grid { grid-template-columns: 1fr; }
   .steps-grid { grid-template-columns: 1fr; gap: 40px; }
   .contact-grid { grid-template-columns: 1fr; gap: 48px; }
   .footer-inner { grid-template-columns: 1fr 1fr; }
